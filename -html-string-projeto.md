@@ -1,0 +1,1 @@
+E bem simples este código vai gerar novos lógica de programações 
